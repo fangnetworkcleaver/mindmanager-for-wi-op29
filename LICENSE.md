@@ -1,4 +1,4 @@
-# 
+# Get the ultimate MindManager for Windows extension with vip MindManager for Windows Extension | themes + offline-access. Featuring themes and offline-access, it's the best choice
 
 
 
